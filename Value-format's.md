@@ -1,7 +1,7 @@
 # Value format's
 We have a lot of different values users can put in, like username's, station id's, station display names, station descriptions, etc. We can't allow everything in those value's. Username's can't have emoji's in them, and can't be 500 characters long for example. In this Wiki page, we write down all of the limitations for all the value's.
 
-* User - Username ?Russian, Japanese, Chinese characters too?
+* User - Username ?Russian, Japanese, Chinese characters too? !Some user's have spaces or other characters in their name!
     * Length of 2 - 32.
     * Can have the values a-z, A-Z, 0-9, _, äëöïü, áéóíú, àèòìù, øåæ and ç.
     * Can not have any other special characters such as dots, comma's, emoji's, etc.
