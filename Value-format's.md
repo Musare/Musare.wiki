@@ -1,5 +1,5 @@
 # Value format's
-We have a lot of different values users can put in, like username's, station id's, station display names, station descriptions, etc. We can't allow everything in those value's. Username's can't have emoji's in them, and can't be 500 characters long for example. In this Wiki page, we write down all of the limitations for all the value's.
+We have a lot of different values users can put in, like username's, station id's, station display names, station descriptions, etc. We can't allow everything in those value's. Username's can't have emoji's in them, and can't be 500 characters long for example. In this section, we write down all of the limitations for all the value's.
 
 * User - Username !Some user's have spaces or other characters in their name!
     * Length of 2 - 32.
@@ -53,3 +53,20 @@ We have a lot of different values users can put in, like username's, station id'
 
 Still left TODO:
 News
+
+# Limits
+There always has to be limits. For obvious reasons, we can't allow users to create an infinite amount of stations. Here we write down the limitations (except for value limitations).
+
+* Community Stations
+    * Users can have a maximum of 3 community stations.
+    * Queues can only be 3 hours long (total of the duration of all songs in the queue).
+    * Users can only queue 15 minutes of songs (total of the duration of all songs per user).
+    * Users can only queue 3 songs in total but only 2 songs in a row.
+
+* Playlists
+    * Max 10 playlists per user.
+    * Max 2000 songs per playlist.
+    * Max length per song is 3 hours.
+
+Still left TODO:
+Rate limiting
