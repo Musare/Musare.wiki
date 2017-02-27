@@ -30,10 +30,12 @@ We have a lot of different values users can put in, like username's, station id'
     * Length of 1 - 64.
     * Can have any ASCII character.
     * Can not have any other special characters such as emoji's.
+* Song/QueueSong - Artists
+    * Size of 1-10.
 * Song/QueueSong - Artist
     * Length of 1 - 32.
     * Can have any ASCII character.
-    * Can not have any other special characters such as emoji's.
+    * Can not have any other special characters such as emoji's. Can not be named NONE.
 * Song/QueueSong - Genre
     * Length of 1 - 16.
     * Can have the values a-z, 0-9 and _;
