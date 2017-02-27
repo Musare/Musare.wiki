@@ -16,7 +16,7 @@ We have a lot of different values users can put in, like username's, station id'
 
 * Station - Station id
     * Length of 2 - 16.
-    * Can have the values a-z, A-Z, 0-9 and _;
+    * Can have the values a-z, 0-9 and _;
     * Can not have any other special characters such as dots, comma's, emoji's, etc.
 * Station - Display name ?Allow special characters or not?
     * Length of 2 - 32.
